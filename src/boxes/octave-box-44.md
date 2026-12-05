@@ -22,26 +22,30 @@ gallery:
 
 Octave - Box 44
 
-In a town just east of Lyra, northwest of Pegasus, there was a musician who only knew one scale, the plain seven-step climb everyone learns first. You know the one; do-re-mi-fa-sol... This was not a handicap. There are twelve pitches in the world, and she had simply never wandered past the seven of that one scale. The trouble was that her songs never finished. She would sing up the scale, reach the seventh note, and stop. Something was missing, a door that never opened onto the next room.
+In the oldest city, they tell of a goddess who ruled the morning sky and chose, one day, to go down into the dark.
 
-She tried to end songs on the first note instead, and that sounded like going nowhere. She tried ending on the seventh, and that sounded like falling. So she carried her unfinished songs around like letters she’d never sent.
+Her sister ruled the dark, and had never once been loved for it. The road there had seven gates, and at each one the gatekeeper held out his hand.
 
-One night she met an old woodworker at the edge of the market, selling boxes out of a handcart. One of them was square, with a lid that slid off like a drawer. On it was a star with eight points, stained in purple, teal and dusty rose, and at the front was a small red diamond that served as a latch.
+“Give me your crown,” he said at the first gate. She had worn it so long she had forgotten it had weight. She gave it up and went on.
 
-“Eight points,” she said. “I only know seven notes.”
+At the second gate it was the bracelet of lapis beads from her wrist. At the third, the long necklace across her chest. At the fourth, the breastplate. At the fifth, the gold ring from her finger. At the sixth, the measuring rod she used to judge the world. At the seventh, her robe.
 
-“Count again,” the woodworker said. “Start at the bottom.”
+Then there was nothing left on her to hide behind. She walked into her sister’s hall as bare as a seed, and what stood there was not weakness. It was courage, the kind that walks seven gates and does not turn back, and a beauty that had never needed a jewel. The hall went still.
 
-She counted the points up one side of the star, seven, and then the eighth point was the first point again, but higher on the box. Same shape, same color, one level up.
+Her sister looked at her and was jealous, as she had been all her life. It was the law of that place that no one who came down could go back up, and the judges did not need to be told twice. They looked at the goddess, and killed her, and hung her body from a hook on the wall.
 
-“That’s the octave,” the woodworker said. “The eighth note isn’t new. It’s your first note, coming home, one level higher. But you aren’t who you were when you left it. You’ve climbed seven steps. So it sounds the same and means something else entirely.”
+Three days passed. Nothing moved in the dark.
 
-She slid the lid open and found it empty, and she understood that whatever she put inside would have to make the same trip. So she folded up the letter she’d carried longest, the oldest unfinished song, and put it in. Then she slid the lid closed, turned the red diamond a quarter turn until the latch caught, and went home.
+Then two small creatures, made from the dirt beneath a god’s fingernail, slipped through the cracks in the wall. They asked for the body, and were given it, and they fed it water and bread from a place the dark had never found. She breathed.
 
-That night she sang the seven notes, and where she had always stopped, she kept going. The eighth note came out of her like a door swinging open in a house she’d lived in all her life. It was her first note again, but higher, and everything the song had been through was inside it.
+She went back up the way she had come. At every gate the gatekeeper gave back what he had taken, the robe and the rod, the ring and the breastplate, the necklace and the bracelet, the crown. And at the eighth gate, the one that is not a gate at all, the morning was waiting.
 
-She finished that song, and then every song she’d ever left behind.
+People said she looked different. They were right. Everything the dark had taken was something she had worn. It had never touched what she carried, the quiet knowledge of her own name, which no one at any gate had thought to ask for.
 
-*Keep something in it you’d be sorry to lose. It will come back to you, one level higher.*
+Long afterward, a woodworker made a box in her memory. He cut eight diamonds from scrap and stained them the colors of the sky between night and morning, purple fading to rose, and set them in a star meeting at a single point. Around the center he laid a circle in teal and bare wood, like a moon in quarters. Seven points for the gates, he said. The eighth for the way out.
+
+He framed it in green, fitted a lid that slides, and added a small red diamond to turn a quarter turn until the latch catches.
+
+*Keep something in it you’d be sorry to lose. No gate can take it, and it will rise with you.*
 
 Part of the [Red Diamond Series – Rubedo]({{ "/boxes/red-diamond-series-rubedo/" | url }}).
