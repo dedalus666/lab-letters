@@ -5,6 +5,7 @@ tags: boxes, Red Diamond, Rubedo
 layout: post.njk
 date: 2026-10-31
 note: "A fair-weather chest: a cloud-streaked sky, a bird in flight, a sun-red diamond high above, the ground below. Build: Hinged lid · rope handles · diamond slot grooved fitting, brass latch on right side."
+narrationStyle: candle
 gallery:
 - skyward-12.jpeg
 - skyward-1.jpeg
