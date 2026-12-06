@@ -4,7 +4,7 @@ kind: box
 tags: boxes, Red Diamond, Rubedo
 layout: post.njk
 date: 2026-11-01
-note: "Inanna went down through seven gates and rose at the eighth. Return, and rebirth. Build: Slip-lid · diamond latch."
+note: "Inanna passed through seven gates and rose to the eighth. Return, and rebirth. Build: Slip-lid · diamond latch."
 narrationStyle: vinyl
 gallery:
 - octave-1.jpeg
@@ -31,7 +31,7 @@ Her sister ruled the dark, and had never felt loved for it, but perhaps it was b
 
 At the second gate it was the bracelet of lapis beads from her wrist. At the third, the necklace at her chest. At the fourth, the breastplate of armor she wore. At the fifth, the gold ring from her finger. At the sixth, the measuring rod she used to judge the world. At the seventh, her robe.
 
-There was nothing left on her. Naked and fully exposed, and she walked into her sister’s hall, bare as a seed, and what stood there was not weakness. It was courage, the kind that walks seven gates and does not turn back, and a beauty that had never needed a jewels or armor, or even cloth. The hall went still.
+There was nothing left on her. Naked, she walked into her sister’s hall, bare as a seed, and what stood there was not weakness. It was courage, the kind that walks seven gates and does not turn back, and a beauty that had never needed a jewels or armor, or even cloth. The hall went still.
 
 Her sister looked at her and was jealous, as she had been all her life. It was the law of that place that no one who came down could go back up, and the judges did not need to be told twice. Before the goddess could speak, they killed her, and hung her body from a hook on the wall.
 
@@ -39,7 +39,7 @@ Three days passed. Nothing moved in the dark.
 
 Then two small creatures, made from the dirt beneath a god’s fingernail, slipped through the cracks in the wall. They stole away the body, wrapped it in a poultice with magical properties, and wet her lips with an elixir of dawn. In time, she breathed again. 
 
-She rose, turned her back on the dark, and went up the way she had come. At every gate the gatekeepers fearfully returned what had been taken, the robe and the rod, the ring and the breastplate, the necklace and the bracelet, the crown. And at the eighth portal, the one that is not a gate at all, the morning was waiting.
+She rose, turned her back on the dark, and went up the way she had come. At every gate the keepers fearfully returned what had been taken, the robe and the rod, the ring and the breastplate, the necklace and the bracelet, the crown. And at the eighth portal, the one that is not a gate at all, the morning was waiting.
 
 People said she looked different. They were right. Everything the dark had taken was something she had worn. It had never touched what she carried, the quiet knowledge of her own name, which no one at any gate had thought to ask for.
 
