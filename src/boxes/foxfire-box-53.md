@@ -5,6 +5,7 @@ tags: boxes, Red Diamond, Rubedo
 layout: post.njk
 date: 2026-11-10
 note: "Beyond the pale glow of moss on rotting wood, the fox alights. Within orange hue and violet sky, treasures lie. Build: Nesting lid · finger joints."
+narrationStyle: vinyl
 gallery:
 - foxfire-1.jpeg
 - foxfire-2.jpeg

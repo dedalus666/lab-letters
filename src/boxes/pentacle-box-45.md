@@ -5,6 +5,7 @@ tags: boxes, Red Diamond, Rubedo
 layout: post.njk
 date: 2026-11-02
 note: "Flames of the star left visible scars but we call them art. The pentacle is the tarot’s diamond: craft and the made world. Build: Nesting lid · finger joints."
+narrationStyle: reel
 gallery:
 - pentacle-4.jpeg
 - pentacle-1.jpeg

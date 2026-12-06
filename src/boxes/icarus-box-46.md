@@ -5,6 +5,7 @@ tags: boxes, Red Diamond, Rubedo
 layout: post.njk
 date: 2026-11-03
 note: "Daedalus, the architect, built the wings. His son burned them. Here the fire is the point. Build: Brass latch · hinged lid."
+narrationStyle: candle
 gallery:
 - icarus-5.jpeg
 - icarus-1.jpeg

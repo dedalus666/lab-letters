@@ -5,6 +5,7 @@ tags: boxes, Red Diamond, Rubedo
 layout: post.njk
 date: 2026-11-09
 note: "Night flight beneath a golden moon. Build: Lift-off lid · finger joints."
+narrationStyle: candle
 gallery:
 - moonlit-sky-1.jpeg
 - moonlit-sky-2.jpeg

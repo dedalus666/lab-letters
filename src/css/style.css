@@ -1461,14 +1461,69 @@ body.is-home .site-footer {
   70% { transform: scale(0.96, 1.04) rotate(-1deg); }
 }
 
+/* ---- Option C: the record ----
+   A record seen from above, turning slowly while the story plays. The
+   tonearm rests off the record until play; then the needle drops on the
+   outer groove and drifts in toward the label as the story goes. */
+.vinyl {
+  flex: none;
+  width: 7.6rem;
+  height: 6.7rem;
+  overflow: visible;
+}
+
+.vinyl-edge { fill: var(--ink); fill-opacity: 0.06; stroke: var(--ink); stroke-width: 1.5; }
+.vinyl-groove { fill: none; stroke: var(--ink); stroke-width: 0.6; opacity: 0.3; }
+.vinyl-label { fill: var(--accent); fill-opacity: 0.22; stroke: var(--ink); stroke-width: 1; opacity: 0.9; }
+.vinyl-diamond { fill: var(--accent); }
+.vinyl-dot { fill: var(--ink); opacity: 0.8; }
+.vinyl-spindle { fill: var(--ink); }
+
+.vinyl-disc {
+  transform-box: view-box;
+  transform-origin: 58px 62px;
+  animation: narration-spin 4s linear infinite;
+  animation-play-state: paused;
+}
+
+.narration.is-playing .vinyl-disc { animation-play-state: running; }
+
+.vinyl-armline { fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; }
+.vinyl-head { fill: var(--ink); }
+.vinyl-weight { fill: var(--ink); opacity: 0.85; }
+.vinyl-pivot { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
+
+.vinyl-arm {
+  --park: -26deg;
+  --sweep: 21.3deg;
+  transform-box: view-box;
+  transform-origin: 122px 16px;
+  transform: rotate(calc(var(--p) * var(--sweep)));
+}
+
+.narration--vinyl:not(.is-started) .vinyl-arm,
+.narration--vinyl.is-ended .vinyl-arm {
+  transform: rotate(var(--park));
+}
+
+/* The arm only eases when it drops or lifts; while following the music it
+   tracks the progress exactly, with no lag. */
+.narration--vinyl:not(.is-started) .vinyl-arm,
+.narration--vinyl.is-ended .vinyl-arm,
+.narration--vinyl.is-dropping .vinyl-arm {
+  transition: transform 0.7s ease;
+}
+
 @media (max-width: 560px) {
   .narration-stage { gap: 0.55rem; }
   .reel { width: 2.4rem; height: 2.4rem; }
+  .vinyl { width: 5.4rem; height: 4.8rem; }
   .narration-track { min-width: 2.5rem; }
   .narration-time { min-width: 5.2rem; font-size: 0.72rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .reel-spokes,
+  .vinyl-disc,
   .narration.is-playing .candle-flame { animation: none; }
 }

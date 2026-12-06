@@ -5,6 +5,7 @@ tags: boxes, Red Diamond, Rubedo
 layout: post.njk
 date: 2026-11-08
 note: "Light radiating outward from a single red center, like the flight of a bird, born of the sun. Build: Hinged lid · rope handles · butterfly latch."
+narrationStyle: reel
 gallery:
 - aurora-1.jpeg
 - aurora-2.jpeg

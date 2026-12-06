@@ -5,6 +5,7 @@ tags: boxes, Red Diamond, Rubedo
 layout: post.njk
 date: 2026-11-05
 note: "Born underwater, transformed into flight: the whole series in one magnificent insect. Build: Hinged lid · brass latch."
+narrationStyle: reel
 gallery:
 - dragonfly-9.jpeg
 - dragonfly-1.jpeg

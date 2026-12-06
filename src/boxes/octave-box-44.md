@@ -5,6 +5,7 @@ tags: boxes, Red Diamond, Rubedo
 layout: post.njk
 date: 2026-11-01
 note: "Inanna went down through seven gates and rose at the eighth. Return, and rebirth. Build: Slip-lid · diamond latch."
+narrationStyle: vinyl
 gallery:
 - octave-1.jpeg
 - octave-2.jpeg
