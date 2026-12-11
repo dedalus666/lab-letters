@@ -152,13 +152,17 @@ module.exports = function (eleventyConfig) {
     return normalizeTags(tagsData).join(" ");
   });
 
-  // Narration audio is attached by file name: drop src/audio/<post-slug>.mp3
-  // (e.g. polaris-box-42.mp3) and that post gets a player — nothing to edit
+  // Narration audio is attached by file name: drop src/audio/<post-slug>.m4a
+  // (e.g. polaris-box-42.m4a; .mp3 also works) and that post gets a player — nothing to edit
   // in the post itself. No file, no player. A post can still name a
   // different file with `narration:` in its front matter.
   eleventyConfig.addFilter("narrationFile", (slug) => {
-    const file = `${slug}.mp3`;
-    return fs.existsSync(path.join(__dirname, "src", "audio", file)) ? file : null;
+    // AAC (.m4a) first, .mp3 as a fallback.
+    for (const ext of ["m4a", "mp3"]) {
+      const file = `${slug}.${ext}`;
+      if (fs.existsSync(path.join(__dirname, "src", "audio", file))) return file;
+    }
+    return null;
   });
 
   // Picks the most-recently-dated featured entry of one specific kind
