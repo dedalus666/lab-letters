@@ -45,7 +45,7 @@ Teo looked at the box for a long time.
 
 “Everything I’ve made is,” Orla said. “The stories we share are evident in the work we do, in what we create. One just has to look closely.”
 
-She pointed at the star. “Do you know what this is? Old card readers call it the Pentacle, or coins. It represents the element of earth. The suit of the maker, the worker, the made world. It never shows a perfect thing. It represents someone *working*, still at a bench, possibly hurt, maybe grieving, but still creating. A perfect thing hasn’t been through fire, or weathered a storm. It has nothing to tell you.”
+She pointed at the star. “Do you know what this is? Old card readers call it the Pentacle. It represents the element of earth. The suit of the maker, the worker, the made world. It never shows a perfect thing. It represents someone *working*, still at a bench, possibly hurt, maybe grieving, but still creating. A perfect thing hasn’t been through fire, or weathered a storm. It has nothing to tell you.”
 
 The next summer Teo made his first box. The corners were not square, the joints gapped, and the lid did not fit right. Frustrated, he'd pitched the box into the fire, only to retrieve it afterwards. He came to Orla's door in tears.
 
