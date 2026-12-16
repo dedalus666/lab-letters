@@ -30,7 +30,7 @@ A carpenter lived there, a hearty, quiet man, who built chests and storage boxes
 
 “Fair weather,” he said. “It’s a chest for fair weather. But it only works if you put the sun in first.”
 
-She laughed, because she thought he was joking, the sun didn't shine here. But he wasn’t. A fair-weather chest, he told her, can’t make a good day. It can only keep one. You had to find a day worth remembering, and you had to carry it home yourself, and hold the memory of that day inside. 
+She laughed, because she thought he was joking; the sun didn’t shine here. But he wasn’t. A fair-weather chest, he told her, can’t make a good day. It can only keep one. You had to find a day worth remembering, and you had to carry it home yourself, and hold the memory of that day inside. 
 
 The girl went looking. There was a rope handle tied to each end of the chest, so she hauled it up the cliffs above the moors, and waited. It took her three weeks, but she was patient. Then one morning a crack opened in the earth below, and a bird came through it, a swift or a hawk, she did not know, flying fast and straight up towards what looked like a red dot in the blue-gray sky. It was the sun. And it was the first time she had ever seen it.
 

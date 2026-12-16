@@ -31,7 +31,7 @@ Her sister ruled the dark, and had never felt loved for it, but perhaps it was b
 
 At the second gate it was the bracelet of lapis beads from her wrist. At the third, the necklace at her chest. At the fourth, the breastplate of armor she wore. At the fifth, the gold ring from her finger. At the sixth, the measuring rod she used to judge the world. At the seventh, her robe.
 
-There was nothing left on her. Naked, she walked into her sister’s hall, bare as a seed, and what stood there was not weakness. It was courage, the kind that walks seven gates and does not turn back, and a beauty that had never needed a jewels or armor, or even cloth. The hall went still.
+There was nothing left on her. Naked, she walked into her sister’s hall, bare as a seed, and what stood there was not weakness. It was courage, the kind that walks seven gates and does not turn back, and a beauty that had never needed jewels or armor, or even cloth. The hall went still.
 
 Her sister looked at her and was jealous, as she had been all her life. It was the law of that place that no one who came down could go back up, and the judges did not need to be told twice. Before the goddess could speak, they killed her, and hung her body from a hook on the wall.
 
@@ -43,10 +43,10 @@ She rose, turned her back on the dark, and went up the way she had come. At ever
 
 People said she looked different. They were right. Everything the dark had taken was something she had worn. It had never touched what she carried, the quiet knowledge of her own name, which no one at any gate had thought to ask for.
 
-Long afterward, a woodworker, inspired by her courage, made a box in her memory. He cut eight diamonds from scrap and stained them the colors of the sky between night and morning, purple fading to rose, and set them in a star meeting at a single point. Around the center he stained a scorched circle in teal touched by fire, like the whole of the moon as it hangs in the pale sky on the horizon. Seven points represented each one of the gates, he said. The eighth for the way out. Together, they resembled the morning star. 
+Long afterward, a woodworker, inspired by her courage, made a box in her memory. He cut eight diamonds from scrap and stained them the colors of the sky between night and morning, purple fading to rose, and set them in a star meeting at a single point. Around the center he stained a scorched circle in teal touched by fire, like the whole of the moon as it hangs in the pale sky on the horizon. Seven points for the gates, he said. The eighth for the way out. Together, they resembled the morning star. 
 
 He framed it in with white pine dyed to match the light of dawn, fitted a sliding panel for a lid, and added a small red diamond as a latch to turn and hold fast what was within. 
 
-*Keep something in it you’d be sorry to lose. What you hold inside, cannot be taken away.*
+*Keep something in it you’d be sorry to lose. What you hold inside cannot be taken away.*
 
 Part of the [Red Diamond Series – Rubedo]({{ "/boxes/red-diamond-series-rubedo/" | url }}).

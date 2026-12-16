@@ -36,13 +36,13 @@ The engine caught. The ground shook violently and then fell away. For a moment t
 
 Ahead of her hung the moon, gold and glorious, looking close enough to touch. And behind her, when she finally dared to turn, was the earth.
 
-She hadn’t expected it. She’d spent so long looking up that she never imagined what it would be to look back. It was small, a blue and white marble, so delicate it seemed like something she could prop on her fingertips. All of it was in there: the kitchen where she sketched her plans, the ship and the map of the stars, the workshop, where she built something not impossible, but most improbable - and all of those doubters and disbelievers who never thought she'd succeed. She'd left them all behind.
+She hadn’t expected it. She’d spent so long looking up that she never imagined what it would be to look back. It was small, a blue and white marble, so delicate it seemed like something she could prop on her fingertips. All of it was in there: the kitchen where she sketched her plans, the ship and the map of the stars, the workshop, where she built something not impossible, but most improbable — and all of those doubters and disbelievers who never thought she'd succeed. She'd left them all behind.
 
 She wasn’t sorry. She wasn’t proud, either. She simply felt, for the first time, the full, quiet enormity of what she’d accomplished. And she was free. 
 
 Rocinante’s little orange flame burned on against the dark, steady as a lamp. Somewhere below, a boy on a rooftop watched it climb until it was a point, and then a pinprick, and then a star among all the other stars.
 
-Years later, a carpenter in a small town made a box as a tribute of that night. He gave it blue and teal for the sky, a gold moon in one corner, a blue-green earth below, the colored grain separated the continents from the oceans, and a winged red rocket-ship with an orange spark at its tail, rising. He scored lines into the box, and scorched it too, as representation of the trial by fire. The lid lifted off like a launch.
+Years later, a carpenter in a small town made a box as a tribute to that night. He gave it blue and teal for the sky, a gold moon in one corner, a blue-green earth below, the colored grain separating the continents from the oceans, and a winged red rocket-ship with an orange spark at its tail, rising. He scored lines into the box, and scorched it too, as a representation of the trial by fire. The lid lifted off like a launch.
 
 *Keep something in it you’d be sorry to lose. It will go with you, wherever your dreams take you.*
 

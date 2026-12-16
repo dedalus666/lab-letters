@@ -37,12 +37,12 @@ It hurt. It took all night. She pulled herself out of her old skin inch by inch,
 
 The old skin stayed behind on the reed. A hollow, perfect copy of everything she had been.
 
-She flew. She crossed the pond in a blink, then crossed it again, because she could. She hovered, shot straight up and then down and cut lines like a knife through the air at impossibly sharp angles - even backwards. She flew over the heads of the older nymphs, though they could not see her. Below, the pond was a green eye the size of a pebble. She was a globe skimmer from that day forward. 
+She flew. She crossed the pond in a blink, then crossed it again, because she could. She hovered, shot straight up and then down and cut lines like a knife through the air at impossibly sharp angles — even backwards. She flew over the heads of the older nymphs, though they could not see her. Below, the pond was a green eye the size of a pebble. She was a globe skimmer from that day forward. 
 
 Later, a girl found the empty hull of her skin still clinging to the reed. She picked it carefully off the stalk and brought it home, and she built a box for it: a red lid streaked with teal and gold, paint splatters on a winged membrane of glittering metallic sheen, hinged, a brass latch, a green and orange base like water and sunset. The skin went inside, and she closed the lid and kept it.
 
 “It’s curious,” she told her mother. “It’s just a shell. Empty. I wonder what became of the creature within.”
 
-*Keep something in it you’d be sorry to lose. It will be a reminder of what you used to be, and the transformation of what you’ve become.*
+*Keep something in it you’d be sorry to lose. It will be a reminder of what you used to be, and the transformation into what you’ve become.*
 
 Part of the [Red Diamond Series – Rubedo]({{ "/boxes/red-diamond-series-rubedo/" | url }}).
