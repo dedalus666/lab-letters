@@ -39,6 +39,12 @@ layout: base.njk
   </ul>
   {% endif %}
   <div class="post-footer">
+    {# Like heart. Clicks are logged as GoatCounter events named like-<slug>;
+       the count is read back from GoatCounter's public counter (see script below). #}
+    <button class="like-button" type="button" data-like="like-{{ page.fileSlug }}" aria-pressed="false" aria-label="Like this post">
+      <svg class="like-heart" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.3 4.5c2.1 0 3.8 1.2 5.7 3.3 1.9-2.1 3.6-3.3 5.7-3.3 3.6 0 5.4 3.9 3.9 7.3C19.5 16.4 12 21 12 21z"/></svg>
+      <span class="like-count" data-like-count></span>
+    </button>
     <button class="share-button" type="button" data-copy-link>share</button>
     <span class="share-feedback" data-copy-feedback aria-live="polite"></span>
   </div>
@@ -48,6 +54,57 @@ layout: base.njk
 (function () {
   var article = document.currentScript.previousElementSibling;
   if (!article) return;
+
+  // ---- Like heart --------------------------------------------------------
+  // Sends one GoatCounter event per browser per post and reads the running
+  // total from GoatCounter's public counter. Needs "Allow adding visitor
+  // counts on your website" ticked in GoatCounter settings; if the counter
+  // can't be read, the heart still works and simply shows no number.
+  // Counts only go up: un-liking changes this browser's heart, not the total.
+  (function () {
+    var like = article.querySelector('[data-like]');
+    if (!like) return;
+    var name = like.getAttribute('data-like');
+    var countEl = like.querySelector('[data-like-count]');
+    var base = null;   // total from GoatCounter (null = unknown)
+    var liked = false, sent = false;
+    var K = 'll-like:' + name, S = 'll-liked-sent:' + name;
+    try { liked = localStorage.getItem(K) === '1'; sent = localStorage.getItem(S) === '1'; } catch (e) {}
+
+    function paint() {
+      like.classList.toggle('is-liked', liked);
+      like.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      if (base === null) { countEl.textContent = ''; return; }
+      var n = base + (liked && !sent ? 1 : 0);   // show our own click right away
+      countEl.textContent = n > 0 ? String(n) : '';
+    }
+    paint();
+
+    // Read the total ("1,234" style string) from GoatCounter.
+    fetch('https://dedalus.goatcounter.com/counter/' + encodeURIComponent(name) + '.json')
+      .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
+      .then(function (d) { base = parseInt(String(d.count).replace(/[^0-9]/g, ''), 10) || 0; paint(); })
+      .catch(function () { /* no count available: heart-only mode */ });
+
+    // count.js loads async; wait briefly for it before logging the event.
+    function send(tries) {
+      if (window.goatcounter && window.goatcounter.count) {
+        window.goatcounter.count({ path: name, title: 'Like: ' + document.title, event: true });
+        sent = true;
+        try { localStorage.setItem(S, '1'); } catch (e) {}
+        if (base !== null) { base += 1; paint(); }
+      } else if (tries > 0) {
+        setTimeout(function () { send(tries - 1); }, 300);
+      }
+    }
+
+    like.addEventListener('click', function () {
+      liked = !liked;
+      try { localStorage.setItem(K, liked ? '1' : '0'); } catch (e) {}
+      paint();
+      if (liked && !sent) send(10);
+    });
+  })();
 
   var btn = article.querySelector('[data-copy-link]');
   var feedback = article.querySelector('[data-copy-feedback]');
