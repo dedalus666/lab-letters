@@ -1265,6 +1265,14 @@ body.is-home .site-footer {
   margin-bottom: 0.6rem;
 }
 
+.narration-credit {
+  margin: 0.7rem 0 0;
+  font-family: "Space Mono", monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
 .narration-stage {
   display: flex;
   align-items: center;
