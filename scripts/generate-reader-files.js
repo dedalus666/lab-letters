@@ -264,6 +264,13 @@ async function generatePdf(outputPath, { title, kind, date, bodyClass, gallery }
     const indent = 20;
 
     paragraphs.forEach((paragraph, i) => {
+      // A line of just --- (or ***) is a divider on the website and a real
+      // page break in the PDF (e.g. a letter followed by a later update).
+      if (/^(-{3,}|\*{3,})$/.test(paragraph)) {
+        doc.addPage();
+        doc.fillColor("#000000").font("Times-Roman").fontSize(13);
+        return;
+      }
       if (i > 0) doc.moveDown(0.75);
       // A paragraph that is one italic span (*text*) is set in italics,
       // with the asterisks dropped.

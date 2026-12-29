@@ -6,10 +6,10 @@ layout: post.njk
 date: 2026-12-29
 featured: true
 spotlight: true
-note: "A letter to my sister on selling the 60 acres our father left us: memories of growing up with the timber and pasture as my backyard."
+note: "A letter to one of my sisters on selling the 60 acres our father left us: memories of growing up with the timber and pasture as my backyard."
 ---
 
-*My father bought this land in 1969 and kept it for the rest of his life. He built two houses on it and raised cattle that we treated more like pets than livestock. When he died, its sixty acres of timber and pasture were left to my sister and me, and this month we sold it. What follows is a letter I wrote to her, recalling what it was to grow up with all of that as my backyard.*
+*My father bought this land in 1969 and kept it for the rest of his life. He built two houses on it and raised cattle that we treated more like pets than livestock. When he died, its sixty acres of timber and pasture were left to my sisters and me, and this month we sold it. What follows is a letter I wrote to one of them, recalling what it was to grow up with all of that as my backyard.*
 
 I have often thought of our land recently. Memories of magical places that I happened upon in the early days when there were 80 acres of unspoiled timber and pasture. The ‘big hole’ behind our house, where I played in a tractor tire among the thorns of sand-burrs, nettles and poison ivy. Paving roads for matchbox cars and digging out little towns and valleys from the soil. I remember discovering the cliff - how daunting and dangerous it seemed, a steep slope of eroding dirt and clay and the winding creek with fallen trees at its bottom. When we discovered it, we didn’t think we could possibly venture down and get back up alive. I would later harvest that same clay to sculpt the little painted pig (I hope) you still have. I had a whole bevy of clay creatures, and I think that little pig with blue eyes is the last one remaining.
 
@@ -30,3 +30,11 @@ I will miss it. But in truth - I have been missing this part of what I describe 
 I have been trying to think of a way to pay some sort of tribute to the land in these last days before we are free of it. I think putting these thoughts down is exactly that.
 
 Happy xmas to you and all of yours. Love you.
+
+---
+
+*An update, from an email I sent after the closing:*
+
+Just wanted to let you know the closing went very well. I sat next to the new owner and we talked for quite some time afterwards. I could not be happier to turn over the property to her and her sons. If I believed in such things, I would credit providence with this outcome. She (Paulette) is very curious about the history and origins of the land and was excited to hear a few stories I told her. I explained that I had hoped the new owners would be good stewards to the land and she promised me that they would be, and I can tell from our conversation that is an honest statement. She is very informed about nature and gardening, horticulture and botany. She was curious about what kinds of grasses were growing in the field, which I was unsure of, but how cool is that? I told her I had written a long email essay of my memories about the land (to you) and she said she would be very interested to read it. So we exchanged emails and phone numbers - I told her I would send her some photos of the old barn and whatever others I could find.
+
+What a day. I will have gin and seven in honor of Papi tonight and toast his memory and the fond memories of growing up that I will always treasure.
