@@ -18,24 +18,37 @@ gallery:
 - black-sun-9.jpeg
 ---
 
+
 Black Sun - Box 47
 
-The old alchemists said the Great Work has four stages, and every apprentice hopes to skip the first. The first is the blackening. They called it *nigredo*, the long dark in which the thing you started with is broken apart until nothing of it is left. They drew a black sun to mark it: the Sol niger, a sun that gives no light.
+Mirabel Quince was an appraiser. She could hold a teacup to the light and tell you the century, the kiln, and the temper of the woman who last drank from it. In forty years, nothing had ever come across her table that she couldn’t put a price on.
 
-An alchemist named Isolde knew this in her head, as everyone does. She did not know it in her hands until the winter her workshop went dark.
+Then she bought a box from a stall at the end of the road, where they sold only things that had lost their names.
 
-It began with the loss of her patron, then her funding, then her eyesight in one eye. One by one the flames in her laboratory went out. She sat in the cold dark with her flasks and her notebooks and watched the contents of her great experiment, three years of patient work, turn from gold to brown to black. A heavy, silent black, like an onyx stone at the bottom of a deep well of murky water. 
+The lid was covered in shapes that didn’t add up to anything. Not a picture. Not a pattern. Something more like a sentence in a language that was still deciding what it meant. She turned it over in her hands and could not begin to say what it was worth.
 
-She wanted to pour it out. Instead, because she had nothing else left to do, she watched it stagnate.
+So she did what she had never done. She asked.
 
-On the fortieth night, something in the flask moved. A small point of red opened in the center of the black, and then, slowly, two curved shapes spread away from it, edged in yellow and green, like wings catching fire. It wasn’t a sun that gave light. It was a sun that was waiting, an eye that watched everything and said nothing.
+The ferryman looked at the lid and said it was a harbor at night, seen from underneath. A widow said it was her husband’s handwriting, the last letter he never finished. A little boy said it was a monster’s family sitting down to supper, and that the youngest one was shy. A general turned pale and said it was a battle plan, and that it kept changing, and he left without his hat.
 
-Isolde understood then what the blackening was. It wasn’t the end of the work. It was the work *beginning*, the part where everything false in you is broken down, so that what’s true can be seen. You can’t skip it. The gold only comes out of the black.
+No two people agreed on anything. Except one thing. In the middle of it all sat a small red diamond, and every person, whatever else they saw, said the same:
 
-She built a chest to hold what she’d learned, with a lid like the flask: a black square with a black sun at the center, a red diamond above it like an open eye, and wings of teal and yellow flame on either side. She set a latch on the front, brass, so that whoever opened it would have to choose to. Inside she stained the wood a deep rose and set a single teal diamond in the lid, the first small clearing of the dark.
+“That one is looking back at me.”
 
-“Do not fear the absence of light,” she wrote on the first page of her notebook. “It is where the rest of the work begins.”
+Some called it the black sun, because, like a sun, no one could look at it straight and everyone knew it by its edges. Mirabel carried it through a hundred towns, collecting answers, and the answers piled up in her notebook until the notebook was stranger than the box.
 
-*Keep something in it you’d be sorry to lose. It will embrace the dark, and come out changed and stronger.*
+In the last town, an old woman with milky eyes asked to hold it. She ran her thumbs across the lid for a long time.
+
+“It’s warm,” she said. “It’s the only dark thing I’ve ever touched that’s warm.” She smiled. “You haven’t told me what you see.”
+
+“I’m an appraiser,” Mirabel said. “I tell people what things are.”
+
+“Then you’ve been doing it backwards, dear. A thing like this doesn’t tell you what it is. It tells you what you are.”
+
+That night, in a rented room, Mirabel finally looked. She didn’t appraise it. She just looked, until the shapes loosened and something rose out of them, slowly, like a face in water, and the red diamond held perfectly still, the way one steady hand will hold another.
+
+She never told anyone what she saw. But she closed her shop the next morning, and for the rest of her life she gave things away.
+
+*Keep something in it you’d be sorry to lose. It will show you what it means to you.*
 
 Part of the [Red Diamond Series – Rubedo]({{ "/boxes/red-diamond-series-rubedo/" | url }}).
