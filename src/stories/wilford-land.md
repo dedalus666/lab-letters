@@ -9,7 +9,11 @@ spotlight: true
 note: "A letter to one of my sisters on selling the 60 acres our father left us: memories of growing up with the timber and pasture as my backyard."
 ---
 
-*My father bought this land in 1969 and kept it for the rest of his life. He built two houses on it and raised cattle that we treated more like pets than livestock. When he died, its sixty acres of timber and pasture were left to my sisters and me, and this month we sold it. What follows is a letter I wrote to one of them, recalling what it was to grow up with all of that as my backyard.*
+*In the late 1960s, my father, Willie purchased 80 acres of untouched land just outside of Shueyville. To him, it was paradise: a place where a creek wound through lush timber, rolling hills, prairie meadows, and pasture. It was there that he would spend his life—building two houses and raising his family.*
+
+*He loved animals, and when he began raising cattle as a hobby, he treated them like pets, naming each one. There were Pop-Tart, Freckles, and Caesar the bull, to name a few. He did the same with the exotic birds he cared for—building shelters and houses for all varieties of rare pheasants, peacocks, and chickens. There was even an owl.*
+
+*When he died, its sixty acres of timber and pasture were left to my sisters and me, and this month we sold it. What follows is a letter I wrote, recalling what it was to grow up with all of that as my backyard.*
 
 I have often thought of our land recently. Memories of magical places that I happened upon in the early days when there were 80 acres of unspoiled timber and pasture. The ‘big hole’ behind our house, where I played in a tractor tire among the thorns of sand-burrs, nettles and poison ivy. Paving roads for matchbox cars and digging out little towns and valleys from the soil. I remember discovering the cliff - how daunting and dangerous it seemed, a steep slope of eroding dirt and clay and the winding creek with fallen trees at its bottom. When we discovered it, we didn’t think we could possibly venture down and get back up alive. I would later harvest that same clay to sculpt the little painted pig (I hope) you still have. I had a whole bevy of clay creatures, and I think that little pig with blue eyes is the last one remaining.
 
