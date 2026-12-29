@@ -23,7 +23,7 @@ Eye of Athanor - Box 47
 
 Mirabel Quince was an appraiser. She could hold a teacup to the light and tell you the century, the kiln, and the temper of the woman who last drank from it. In forty years, nothing had ever come into her shop that she couldn’t put a price on.
 
-She once bought a box from an alchemist who often brought in odd tools of his trade: glassware, vials and flasks. This one was different. It was a wooden box with shapes and symbols that didn’t appear to add up to anything. Not a picture. Possibly a pattern. Something more like a sentence in a language that wasn’t spoken any longer. She turned it over in her hands and could not begin to say what it was worth. “What does it mean?” she asked the alchemist.
+She once bought a box from an alchemist who often brought in odd tools of his trade: glassware, vials and flasks. This one was different. It was a wooden box with a red diamond at its center among other shapes and symbols that didn’t appear to add up to anything. Not a picture. Possibly a pattern. Something more like a sentence in a language that wasn’t spoken any longer. She turned it over in her hands and could not begin to say what it was worth. “What does it mean?” she asked the alchemist.
 
 “What does it mean to you?” he retorted.
 
