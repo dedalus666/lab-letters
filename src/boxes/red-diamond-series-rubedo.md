@@ -33,7 +33,7 @@ The twelve boxes:
 * [Octave – Box 44]({{ "/boxes/octave-box-44/" | url }})<br>Inanna went down through seven gates and rose at the eighth. Return, and rebirth. *Build: Slip-lid · diamond latch.*
 * [Pentacle – Box 45]({{ "/boxes/pentacle-box-45/" | url }})<br>Flames of the star left visible scars but we call them art. The pentacle is the tarot’s diamond: craft and the made world. *Build: Nesting lid · finger joints.*
 * [Icarus – Box 46]({{ "/boxes/icarus-box-46/" | url }})<br>Daedalus, the architect, built the wings. His son burned them. Here the fire is the point. *Build: Brass latch · hinged lid.*
-* [Black Sun – Box 47]({{ "/boxes/black-sun-box-47/" | url }})<br>The Sol niger: the dark sun of the blackening stage, wings of flame, diamond eye of fire. *Build: Hinged lid · brass latch.*
+* [Eye of Athanor – Box 47]({{ "/boxes/eye-of-athanor-box-47/" | url }})<br>Eye of Athanor: the dark sun of the blackening stage, wings of flame, diamond eye of fire. *Build: Hinged lid · brass latch.*
 * [Dragonfly – Box 48]({{ "/boxes/dragonfly-box-48/" | url }})<br>Born underwater, transformed into flight: the whole series in one magnificent insect. *Build: Hinged lid · brass latch.*
 * [The Watcher – Box 49]({{ "/boxes/the-watcher-box-49/" | url }})<br>The diamond is an open eye, and the scorch made the stripes. It watches over what’s inside. *Build: Hinged lid · brass latch · wood handles.*
 * [Horizon – Box 50]({{ "/boxes/horizon-box-50/" | url }})<br>A sun about to set, and simultaneously rise on the other side of the world. Each new day is another chance. *Build: Hinged lid · butterfly latch with padlock and key · wood handles.*
