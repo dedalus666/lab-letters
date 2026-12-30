@@ -19,13 +19,13 @@ gallery:
 
 Horizon - Box 50
 
-On the north coast, where the sea took more than it gave, a fisherman named Anders built things in the hours between tides. Of everything he made, a simple box was his favorite: compact and secure, ready to go, like a boat pulled up on the sand, cut from salt-bleached driftwood with its scars left in, with a wooden handle at each end and a butterfly latch on the front. It held his tools. On the lid he had stained the whole of a day: orange climbing into blue-green, a ray of red fire scorched across the middle, and three peculiar shapes: a yellow diamond for the horizon, a teal circle for the moon, and a red diamond to represent the sun.
+On the north coast, where the sea took more than it gave, a fisherman named Anders built things in the hours between tides. Of everything he made, a simple box was his favorite: compact and secure, ready to go, like a boat pulled up on the sand, cut from salt-bleached driftwood with its scars left in, a wooden handle at each end and a butterfly latch on the front. It held his tools. On the lid he had stained the whole of a day: orange climbing into blue-green, a ray of red fire scorched across the middle, and three peculiar shapes: a yellow diamond for the horizon, a teal circle for the moon, and a red diamond to represent the sun.
 
 “That’s all there is,” he liked to say. “The line, the light, and the watch.”
 
 When Anders died, his ashes came home to his wife Marit in a clay urn, and the urn looked wrong on every shelf. One night she emptied the box of its chisels and planes and laid him inside, among the shavings still caught in the grain. She closed the butterfly latch. For the first time in weeks, she slept.
 
-For a long season the box stayed on the kitchen table, and she lived around it. She talked to it. She set a cup beside it each morning. Grief, she learned, is not a single wave but the tide itself, going out and coming back, and some days she could not rise from her chair, so deep was it.
+For a long season the box stayed on the kitchen table, and she lived around it. She talked to it. She set a cup beside it each morning. Grief, she learned, is not a single wave but the tide itself, going out and coming back, so constant that some days she could not rise from her chair.
 
 But the mornings kept arriving, gray and heavy, asking something of her. So one dawn she carried the box to the shore by its two handles and sat facing the water as the sun came up. The light fell across her face and she noticed how good it felt. Before her, where the ocean met the sky, the horizon glowed, a line so thin it could be drawn with a single stroke, and she understood the meaning of Anders’ box. The sun sets and the moon takes the watch, and past the edge of the sea the same sun is already climbing for someone else. Nothing is finished for good.
 
