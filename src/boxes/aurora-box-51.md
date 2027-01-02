@@ -21,26 +21,31 @@ gallery:
 
 Aurora - Box 51
 
-In the far north there is a winter that lasts for months. The sun goes down in autumn and does not come back until the ice begins to crack. In the village of Skarn, the people called it the Long Night, and they measured it in oil and in patience.
+Beneath a mountain that no one trusted sat the village of Skarn, and at the top of its one crooked street, in a house with a chimney that smoked in every weather, lived a woman the village trusted even less.
 
-By the sixty-fifth day, the oil was low and the patience lower. The children had stopped asking when the sun would return. The old people had stopped saying.
+Her name was Ingrith. She kept ravens. She gathered herbs at night and talked to the weather as though it might answer. When milk soured in Skarn, it was her fault. When a child wandered off, people looked toward her door. They crossed the street rather than pass her gate, and they hung sprigs of rowan over their windows, and none of it troubled her. She only stoked her fire and stared at the mountain.
 
-A girl named Ilka, who was nine, went out onto the ice alone. She wasn’t looking for anything. She just wanted to be somewhere that wasn’t the inside of a dark house. She dragged a small wooden box behind her on a rope. The grain on the bottom was stained blue and red from being pulled over rocks of the same color. It was a simple but curious box, the kind her father made out of scraps from the boatyard, with a latch on the front shaped like a butterfly and a handle of braided rope at each end. There were a number of odd geometric shapes on the lid; nobody knew what they represented. There was a red diamond in the middle, a ring of teal around it, and an array of diamond shapes spreading out from the center like the fingers of an open hand.
+One autumn, the mountain woke. Fire spilled from its crown, the snowmelt broke the river, and a black cloud of ash rolled down the valley toward Skarn, which lay directly in its path. The villagers prayed and packed. But that night they saw Ingrith walking the edge of the village with a lantern in one hand and a small box in the other. At each corner of Skarn she stopped, lifted the lid, and spoke to whatever was inside.
 
-She sat on the ice, opened the lid, and said, to nobody, “When the sun comes back, I’m going to capture it.”
+By dawn, the lava had split around the village like water around a stone. The flood turned aside at the mill. The ash fell as gray snow on every roof in the valley but theirs. Skarn stood untouched within a ring of scorched earth, its windows unbroken.
 
-Far above her, the sky flickered.
+Nobody thanked her. They didn’t know how. They only began, quietly, to leave her gate alone.
 
-A green line crossed the dark. Then a second, then a third, bending like cloth in wind. Red followed, low along the horizon, and violet, and for a moment the whole sky was a bird opening its wings from a single bright point. The light poured down across the ice until she could see her own shadow, long and blue, and the red diamond on her lid caught it and glowed like a coal.
+Ingrith died many winters later in her chair by the fire. When the villagers came to the house, they found the box on the mantel. It was stained blue and red like a sky at the end of its night, with braided rope handles and a butterfly latch, and across the lid a red diamond at the center, ringed in teal, and a fan of diamonds spreading outward like the feathers of a bird in flight. It was Aurora, the mythical bird of the sun, who hatches from the first ember of each day and flies ahead of dawn so that the light has something to follow.
 
-Ilka had never been so small, or so held.
+Inside were these things:
 
-She stayed until the colors faded. Then she hauled the box home and told everyone in Skarn where the sun had gone. It hadn’t left. It was just somewhere beyond the edge of the world, sending its light up in long bright feathers. It had sent a bird to remind them. That was what the odd shapes on the box represented. 
+- A jar of thunder, its lid still humming.
+- Seven feathers, warm to the touch and faintly orange.
+- A spool of thread the color of the hour before sunrise.
+- A compass whose needle pointed toward whatever you had lost.
+- A key to a door no one in Skarn could find.
+- A vial of December morning, still cold.
+- A letter written in cinders and signed with a small, drawn flame.
+- An egg-shaped stone that grew warmer when anyone in the village was in danger.
 
-The old woman at the end of the village, who remembered ninety winters, put her hand on the painted lid and said, “That’s what dawn is. Not the sun itself, but a light in the sky as a signal. The first thing the sun does when it remembers us.”
+The next morning, someone left a loaf of bread at her doorstep. By evening there were candles, a knitted scarf, a child’s drawing of a woman and a bird, and a hundred other small gifts. They came every day that year, and every year on the anniversary of the fire. Some say that by morning, something is always left on the mantel in return.
 
-Eleven days later, the sun returned. The village kept the box, and each Long Night someone opened it and watched the sky. 
-
-*Keep something in it you’d be sorry to lose. It will glow when the dark is longest and be there when the light returns.*
+*Keep something in it you’d be sorry to lose. It will be guarded long after you’re gone.*
 
 Part of the [Red Diamond Series – Rubedo]({{ "/boxes/red-diamond-series-rubedo/" | url }}).
