@@ -42,7 +42,7 @@ Inside were these things:
 - A key to a door no one in Skarn could find.
 - A vial of December morning, still cold.
 - A letter written in cinders and signed with a small, drawn flame.
-- An egg-shaped stone that could summon a parliament of rooks.
+- An egg-shaped stone used to summon a parliament of rooks.
 
 The next morning, someone left a loaf of bread near the moss at her doorstep. By evening there were candles, a knitted scarf, a child’s drawing of a woman and a bird, and a hundred other small gifts. They came every day that year, and every year on the anniversary of the fire. Some say that by morning, something is always left on the mantel in return.
 
