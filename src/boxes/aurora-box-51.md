@@ -21,7 +21,7 @@ gallery:
 
 Aurora - Box 51
 
-Beneath a mountain that no one trusted sat the village of Skarn, and at the top of its one crooked street, in a house with a chimney that smoked in every weather, lived a woman the village trusted even less.
+Beneath a mountain in a black forest no one trusted sat the village of Skarn, and at the top of its one crooked street, in a house with a chimney that belched purple smoke, lived a woman the village trusted even less.
 
 Her name was Ingrith. She kept ravens. She gathered herbs at night and talked to the weather as though it might answer. When milk soured in Skarn, it was her fault. When a child wandered off, people looked toward her door. They crossed the street rather than pass her gate, and they hung sprigs of rowan over their windows, and none of it troubled her. She only stoked her fire and stared at the mountain.
 
@@ -31,7 +31,7 @@ By dawn, the lava had split around the village like water around a stone. The fl
 
 Nobody thanked her. They didn’t know how. They only began, quietly, to leave her gate alone.
 
-Ingrith died many winters later in her chair by the fire. When the villagers came to the house, they found the box on the mantel. It was stained blue and red like a sky at the end of its night, with braided rope handles and a butterfly latch, and across the lid a red diamond at the center, ringed in teal, and a fan of diamonds spreading outward like the feathers of a bird in flight. It was Aurora, the mythical bird of the sun, who hatches from the first ember of each day and flies ahead of dawn so that the light has something to follow.
+Ingrith died many winters later, alone in her chair by the fire. When the villagers came to the house, they found the box on the mantel. It was stained blue and red like a sky at the end of its night, with braided rope handles and a butterfly latch, and across the lid a red diamond at the center, ringed in teal, and a fan of diamonds spreading outward like the feathers of a bird in flight. It was Aurora, the mythical bird of the sun, who hatches from the first ember of each day and flies ahead of dawn so that the light has something to follow.
 
 Inside were these things:
 
@@ -42,10 +42,10 @@ Inside were these things:
 - A key to a door no one in Skarn could find.
 - A vial of December morning, still cold.
 - A letter written in cinders and signed with a small, drawn flame.
-- An egg-shaped stone that grew warmer when anyone in the village was in danger.
+- An egg-shaped stone that could summon a parliament of rooks.
 
-The next morning, someone left a loaf of bread at her doorstep. By evening there were candles, a knitted scarf, a child’s drawing of a woman and a bird, and a hundred other small gifts. They came every day that year, and every year on the anniversary of the fire. Some say that by morning, something is always left on the mantel in return.
+The next morning, someone left a loaf of bread near the moss at her doorstep. By evening there were candles, a knitted scarf, a child’s drawing of a woman and a bird, and a hundred other small gifts. They came every day that year, and every year on the anniversary of the fire. Some say that by morning, something is always left on the mantel in return.
 
-*Keep something in it you’d be sorry to lose. It will be guarded long after you’re gone.*
+*Keep something in it you’d be sorry to lose. Embrace the mystery of the curiosities you find.*
 
 Part of the [Red Diamond Series – Rubedo]({{ "/boxes/red-diamond-series-rubedo/" | url }}).
