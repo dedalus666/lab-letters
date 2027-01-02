@@ -21,7 +21,7 @@ gallery:
 
 Aurora - Box 51
 
-Beneath a mountain in a black forest no one trusted sat the village of Skarn, and at the top of its one crooked street, in a house with a chimney that belched purple smoke, lived a woman the village trusted even less.
+Beneath a mountain in a black forest no one trusted sat the village of Skarn, and at the top of its one crooked street, in a house with a chimney that belched purple haze, lived a woman the village trusted even less.
 
 Her name was Ingrith. She kept ravens. She gathered herbs at night and talked to the weather as though it might answer. When milk soured in Skarn, it was her fault. When a child wandered off, people looked toward her door. They crossed the street rather than pass her gate, and they hung sprigs of rowan over their windows, and none of it troubled her. She only stoked her fire and stared at the mountain.
 
@@ -40,12 +40,12 @@ Inside were these things:
 - A spool of thread the color of the hour before sunrise.
 - A compass whose needle pointed toward whatever you had lost.
 - A key to a door no one in Skarn could find.
-- A vial of December morning, still cold.
+- A vial of December morning, still frosty.
 - A letter written in cinders and signed with a small, drawn flame.
-- An egg-shaped stone used to summon a parliament of rooks.
+- An egg-shaped stone that allows one to summon a murder of crows.
 
 The next morning, someone left a loaf of bread near the moss at her doorstep. By evening there were candles, a knitted scarf, a child’s drawing of a woman and a bird, and a hundred other small gifts. They came every day that year, and every year on the anniversary of the fire. Some say that by morning, something is always left on the mantel in return.
 
-*Keep something in it you’d be sorry to lose. Embrace the mystery of the curiosities you find.*
+*Keep something in it you’d be sorry to lose. Embrace the mystery of the curiosities you discover.*
 
 Part of the [Red Diamond Series – Rubedo]({{ "/boxes/red-diamond-series-rubedo/" | url }}).
